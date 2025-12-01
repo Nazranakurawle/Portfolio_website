@@ -8,6 +8,13 @@ document.addEventListener('DOMContentLoaded', function(){
     if(href===path) a.classList.add('active','fw-bold');
   });
 
+  
+  document.querySelectorAll('.img-click').forEach(img => {
+    img.addEventListener('click', function () {
+      document.getElementById('modalImg').src = this.src;
+    });
+  });
+
   // Simple contact form validation (frontend only)
   const contactForm = document.getElementById('contactForm');
   if(contactForm){
